@@ -1,0 +1,13 @@
+Platform,Package,Content,Level,FeeBasis,MonthlyFee,NonDisplayLicence
+LSEG RTDS,L-EQEU1,European equities,L1,user,60,yes
+LSEG RTDS,L-EQEU2,European equities,L2 depth,user,140,no
+LSEG RTDS,L-GOVEU,Eurozone government bonds,L1,user,95,no
+LSEG RTDS,L-IRS,EUR swap composites,L1,user,120,yes
+LSEG RTDS,L-FX,FX spot composite,L1,user,45,no
+LSEG RTDS,L-CMD,Commodity futures,L1,user,70,no
+Bloomberg B-PIPE,B-EQEU1,European equities,L1,user,55,no
+Bloomberg B-PIPE,B-GOVEU,Eurozone government bonds,L1,user,110,no
+Bloomberg B-PIPE,B-IRS,EUR swap composites,L1,user,130,yes
+Bloomberg B-PIPE,B-CDS,Credit indices,L1,user,150,yes
+Bloomberg B-PIPE,B-USTSY,US Treasuries,L1,user,85,no
+Bloomberg B-PIPE,B-FX,FX spot composite,L1,user,40,no

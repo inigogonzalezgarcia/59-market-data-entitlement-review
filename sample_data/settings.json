@@ -1,0 +1,16 @@
+{
+  "organisation": "Woodgrove Securities",
+  "review_date": "2026-11-20",
+  "invoice_cutoff": "2026-11-25",
+  "currency": "EUR",
+  "unused_days": 90,
+  "grace_days": 30,
+  "app_unused_days": 30,
+  "previous_score": 71.4,
+  "owners": {
+    "mdm": "Eva Iglesias (Market data)",
+    "platform": "Rubén Martos (Market data platform)",
+    "compliance": "Alicia Herrero (Compliance)",
+    "procurement": "Luis Romero (Vendor management)"
+  }
+}

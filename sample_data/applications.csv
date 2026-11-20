@@ -1,0 +1,5 @@
+App,Name,Platform,Packages,Owner,LastUsed
+APP-PRC,Bond pricing engine,Bloomberg B-PIPE,B-GOVEU; B-USTSY,Iker Sarasola,2026-11-20
+APP-CURVE,Swap curve builder,LSEG RTDS,L-IRS,Marta Alonso,2026-11-20
+APP-SPRD,Credit spread monitor,Bloomberg B-PIPE,B-CDS,,2026-11-20
+APP-RISKOLD,Legacy risk feed,LSEG RTDS,L-IRS; L-GOVEU,Diego Castaño,2026-08-14

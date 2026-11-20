@@ -1,0 +1,13 @@
+Platform,Package,BilledUnits,DeclaredUnits
+LSEG RTDS,L-EQEU1,7,7
+LSEG RTDS,L-EQEU2,4,4
+LSEG RTDS,L-GOVEU,11,11
+LSEG RTDS,L-IRS,11,11
+LSEG RTDS,L-FX,14,14
+LSEG RTDS,L-CMD,2,2
+Bloomberg B-PIPE,B-EQEU1,7,7
+Bloomberg B-PIPE,B-GOVEU,7,7
+Bloomberg B-PIPE,B-IRS,3,3
+Bloomberg B-PIPE,B-CDS,11,11
+Bloomberg B-PIPE,B-USTSY,6,6
+Bloomberg B-PIPE,B-FX,5,5
